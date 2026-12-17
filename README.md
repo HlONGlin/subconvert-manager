@@ -1,5 +1,8 @@
 # SubConvert Manager
 
+> [!IMPORTANT]
+> **停止公开更新说明**：此项目出于安全考虑，已经不打算再更新后续版本。如果有需要的话请联系：https://t.me/maomao7500 ，费用为 5 元 RMB。
+
 > 轻量级订阅管理与代理格式转换工具，支持 Clash / V2Ray 双向互转、公共 Token 分发及安全路径隔离。
 
 [![Python](https://img.shields.io/badge/Python-3.9%2B-blue?logo=python&logoColor=white)](https://python.org)
